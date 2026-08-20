@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ニュース記事や動画を保存し、あとで見返せるリンク管理アプリ Aftory">
+  <title>Aftory | あとで見たいを、ひとつに。</title>
+  <style>
+    :root{--rose:#d56870;--deep:#842f40;--ink:#211b1d;--muted:#74686b;--line:#efd9dc;--paper:#fffafa}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;background:linear-gradient(145deg,#fff 0%,#fff4f4 55%,#f8e5de 100%);line-height:1.75}
+    header{max-width:1040px;margin:auto;padding:28px 22px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:850}.mark{width:25px;height:35px;background:linear-gradient(160deg,#e28083,var(--rose));border-radius:7px 7px 3px 3px;clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%)}nav a{color:var(--deep);text-decoration:none;font-weight:700;margin-left:22px}
+    main{max-width:1040px;margin:auto;padding:38px 22px 80px}.hero{min-height:560px;padding:76px 60px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:46px;background:rgba(255,255,255,.88);border:1px solid var(--line);border-radius:38px;box-shadow:0 28px 90px rgba(112,43,54,.11);overflow:hidden}.eyebrow{color:var(--deep);font-weight:800;letter-spacing:.08em}.hero h1{font-size:clamp(38px,5.5vw,58px);line-height:1.18;letter-spacing:-.035em;margin:14px 0 24px}.hero h1 span{display:block;white-space:nowrap}.hero p{font-size:18px;color:var(--muted);max-width:570px}.visual{aspect-ratio:4/5;border-radius:38px;background:linear-gradient(155deg,#9d394b,#df777b 56%,#f4c3b6);padding:28px;display:flex;flex-direction:column;gap:15px;transform:rotate(2deg);box-shadow:0 25px 50px rgba(111,37,50,.22)}.mini{background:rgba(255,255,255,.94);border-radius:18px;padding:18px;box-shadow:0 9px 24px rgba(71,28,36,.12)}.mini small{color:var(--rose);font-weight:800}.mini strong{display:block;margin-top:4px}.play{margin:auto;width:76px;height:76px;border-radius:50%;background:white;display:grid;place-items:center;color:var(--deep);font-size:28px;box-shadow:0 14px 34px rgba(70,25,33,.22)}
+    .section{padding:88px 0 10px}.section h2{text-align:center;font-size:clamp(30px,5vw,46px);line-height:1.2;margin:0 0 12px}.lead{text-align:center;color:var(--muted);font-size:18px;margin:0 auto 38px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:24px;padding:28px;min-height:230px}.icon{width:50px;height:50px;border-radius:16px;background:#f9dfe0;display:grid;place-items:center;color:var(--deep);font-size:24px;font-weight:900}.card h3{font-size:21px;margin:22px 0 8px}.card p{color:var(--muted);margin:0}.cta{margin-top:78px;padding:48px;text-align:center;border-radius:30px;background:var(--deep);color:white}.cta h2{margin:0 0 8px}.cta p{margin:0;color:#f9dfe2}.links{margin-top:22px}.links a{display:inline-block;margin:5px 8px;color:white;font-weight:750}
+    footer{text-align:center;color:var(--muted);padding:0 22px 42px;font-size:14px}
+    @media(max-width:760px){header{padding-top:22px}nav a{margin-left:12px;font-size:13px}.hero{grid-template-columns:1fr;padding:48px 25px;min-height:auto;gap:40px}.hero h1{font-size:clamp(30px,9.2vw,43px);line-height:1.2}.visual{max-width:330px;width:100%;margin:auto;transform:none}.grid{grid-template-columns:1fr}.section{padding-top:64px}.cta{padding:38px 22px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="mark" aria-hidden="true"></span><span>Aftory</span></div>
+    <nav><a href="support.html">サポート</a><a href="privacy.html">プライバシー</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">あとで見たいを、ひとつに。</div>
+        <h1><span>情報をためずに、</span><span>生かすための保存。</span></h1>
+        <p>Aftoryは、ニュース記事やYouTube・TikTokの動画をまとめて保存し、必要なときにすぐ見返せるリンク管理アプリです。</p>
+      </div>
+      <div class="visual" aria-label="Aftoryの利用イメージ">
+        <div class="mini"><small>テクノロジー</small><strong>気になる記事を、あとでじっくり</strong></div>
+        <div class="mini"><small>10秒要約</small><strong>読む前にポイントを素早く確認</strong></div>
+        <div class="play">▶</div>
+        <div class="mini"><small>動画</small><strong>YouTube・TikTokもまとめて管理</strong></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>集める、整理する、見返す。</h2>
+      <p class="lead">日々の情報収集を、シンプルで心地よい習慣に。</p>
+      <div class="grid">
+        <article class="card"><div class="icon">＋</div><h3>共有からすぐ保存</h3><p>Safariや対応アプリの共有画面から、気になった記事や動画をAftoryへ保存できます。</p></article>
+        <article class="card"><div class="icon">AI</div><h3>要点をすばやく確認</h3><p>AI要約と自動タグ付けで、保存した情報の内容や分類を効率よく確認できます。</p></article>
+        <article class="card"><div class="icon">✓</div><h3>あとで読むを忘れない</h3><p>未読・既読の管理とリマインダー通知で、保存したままの記事を見返すきっかけを作ります。</p></article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Aftory</h2>
+      <p>ニュースも動画も、自分だけのライブラリへ。</p>
+      <div class="links"><a href="support.html">サポートを見る</a><a href="privacy.html">プライバシーポリシー</a></div>
+    </section>
+  </main>
+  <footer>© 2026 Aftory</footer>
+</body>
+</html>
